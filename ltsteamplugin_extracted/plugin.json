@@ -1,0 +1,10 @@
+﻿{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "zetacore",
+  "common_name": "ZetaCore",
+  "description": "ZetaCore Steam Plugin!",
+  "version": "7.2.1",
+  "include": [
+    "public"
+  ]
+}
